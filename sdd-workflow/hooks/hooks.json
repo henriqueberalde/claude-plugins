@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          { "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/pre-tool-use.sh\"" }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(sdd-workflow:)?implementer$",
+        "hooks": [
+          { "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/require-green.sh\"", "timeout": 900 }
+        ]
+      }
+    ]
+  }
+}

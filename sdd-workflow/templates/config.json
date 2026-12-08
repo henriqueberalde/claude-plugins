@@ -1,0 +1,29 @@
+{
+  "protectedBranches": [
+    "main"
+  ],
+  "build": "make build",
+  "test": "make test",
+  "writable": {
+    "planner": [
+      "specs/*"
+    ],
+    "test-writer": [
+      "tests/*"
+    ],
+    "implementer": [
+      "src/*",
+      "specs/*/tasks.md"
+    ]
+  },
+  "shellProtected": {
+    "test-writer": [
+      "src/"
+    ],
+    "implementer": [
+      "tests/"
+    ]
+  },
+  "readonlyCommands": [],
+  "bashBlocklist": []
+}

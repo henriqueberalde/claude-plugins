@@ -1,0 +1,14 @@
+{
+  "name": "personal",
+  "owner": {
+    "name": "Carlos Henrique"
+  },
+  "plugins": [
+    {
+      "name": "sdd-workflow",
+      "source": "./sdd-workflow",
+      "description": "Spec Kit + test-first agent workflow: planner, test-writer, implementer, reviewer, with role guards."
+    }
+  ],
+  "description": "Personal Claude Code plugins"
+}

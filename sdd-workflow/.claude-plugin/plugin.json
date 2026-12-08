@@ -1,0 +1,8 @@
+{
+  "name": "sdd-workflow",
+  "version": "0.2.0",
+  "description": "Spec Kit + test-first agent workflow: planner, test-writer, implementer, reviewer, with role guards enforced by hooks.",
+  "author": {
+    "name": "Carlos Henrique"
+  }
+}
